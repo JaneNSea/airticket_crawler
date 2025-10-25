@@ -1,0 +1,148 @@
+[
+  {
+    "datetime": "2025-09-09 10:13:27",
+    "origin": "北京",
+    "dest": "深圳",
+    "date": "2025-09-10",
+    "crawler": "同程网",
+    "filters": {
+      "min_price": 0,
+      "max_price": 3000,
+      "time_periods": [
+        "morning",
+        "afternoon"
+      ]
+    },
+    "results_count": 24,
+    "lowest_price": 780,
+    "average_price": 1240
+  },
+  {
+    "datetime": "2025-09-09 10:34:34",
+    "origin": "北京",
+    "dest": "西安",
+    "date": "2025-09-25",
+    "crawler": "飞猪网",
+    "filters": {
+      "min_price": 500,
+      "max_price": 2500,
+      "time_periods": [
+        "morning",
+        "afternoon",
+        "evening"
+      ]
+    },
+    "results_count": 18,
+    "lowest_price": 860,
+    "average_price": 1380
+  },
+  {
+    "datetime": "2025-09-09 10:35:00",
+    "origin": "北京",
+    "dest": "西安",
+    "date": "2025-09-18",
+    "filters": {
+      "min_price": 200,
+      "max_price": 2000,
+      "time_periods": [
+        "afternoon",
+        "evening"
+      ]
+    },
+    "results_count": 15,
+    "lowest_price": 820,
+    "average_price": 1260,
+    "crawler": "飞猪网"
+  },
+  {
+    "datetime": "2025-09-09 10:35:15",
+    "origin": "北京",
+    "dest": "西安",
+    "date": "2025-09-18",
+    "crawler": "去哪儿网, 飞猪网"
+  },
+  {
+    "datetime": "2025-09-09 10:40:27",
+    "origin": "北京",
+    "dest": "长春",
+    "date": "2025-09-18",
+    "crawler": "携程网"
+  },
+  {
+    "datetime": "2025-09-09 11:14:23",
+    "origin": "北京",
+    "dest": "杭州",
+    "date": "2025-09-17",
+    "crawler": "飞猪网"
+  },
+  {
+    "datetime": "2025-09-09 13:20:04",
+    "origin": "北京",
+    "dest": "深圳",
+    "date": "2025-09-10",
+    "crawler": "去哪儿网, 同程网, 飞猪网"
+  },
+  {
+    "datetime": "2025-09-09 13:29:24",
+    "origin": "北京",
+    "dest": "天津",
+    "date": "2025-09-17",
+    "crawler": "去哪儿网, 同程网, 飞猪网"
+  },
+  {
+    "datetime": "2025-09-09 13:31:05",
+    "origin": "北京",
+    "dest": "上海",
+    "date": "2025-09-25",
+    "crawler": "去哪儿网, 同程网, 飞猪网"
+  },
+  {
+    "datetime": "2025-09-17 22:07:08",
+    "origin": "北京",
+    "dest": "深圳",
+    "date": "2025-09-24",
+    "crawler": "飞猪网"
+  },
+  {
+    "datetime": "2025-09-17 22:07:54",
+    "origin": "北京",
+    "dest": "深圳",
+    "date": "2025-09-24",
+    "crawler": "去哪儿网"
+  },
+  {
+    "datetime": "2025-09-17 22:08:22",
+    "origin": "北京",
+    "dest": "武汉",
+    "date": "2025-09-18",
+    "crawler": "去哪儿网, 同程网"
+  },
+  {
+    "datetime": "2025-09-19 10:48:38",
+    "origin": "北京",
+    "dest": "深圳",
+    "date": "2025-09-24",
+    "crawler": "去哪儿网, 携程网, 同程网, 飞猪网"
+  },
+  {
+    "datetime": "2025-09-19 10:49:47",
+    "origin": "北京",
+    "dest": "深圳",
+    "date": "2025-09-24",
+    "crawler": "去哪儿网, 携程网, 同程网, 飞猪网"
+  },
+  {
+    "datetime": "2025-09-19 10:50:03",
+    "origin": "北京",
+    "dest": "深圳",
+    "date": "2025-09-24",
+    "crawler": "去哪儿网"
+  },
+  {
+    "datetime": "2025-09-19 10:59:50",
+    "origin": "北京",
+    "dest": "深圳",
+    "date": "2025-09-25",
+    "crawler": "去哪儿网, 携程网, 同程网, 飞猪网"
+  }
+]
